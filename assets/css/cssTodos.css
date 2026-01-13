@@ -32,7 +32,8 @@ li {
 }
 
 
-li:hover span {
+li:hover span.delete,
+li:hover span.check {
 	width: 40px;
 	opacity: 1;
 }
@@ -47,16 +48,24 @@ li:nth-child(2n) {
 }
 
 
-span {
-	background: #e74c3c;
+span.delete,
+span.check {
 	height: 40px;
-	margin-right: 20px;
 	text-align: center;
 	color: white;
 	width: 0px;
 	display: inline-block;
 	transition: 0.2s linear;
 	opacity: 0;
+}
+
+span.delete {
+	background: #e74c3c;
+}
+
+span.check {
+	background: #27ae60;
+	margin-right: 20px;
 }
 
 input {
